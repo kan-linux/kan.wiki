@@ -1,13 +1,14 @@
 Welcome to the kan-Linux wiki!
 
-1. How to use LiveISO in Virtual Machine
+[LiveISO download and integrity verification](https://github.com/kan-linux/kan/wiki/LiveISO-download-and-integrity-verification)
+
+[How to use LiveISO in Virtual Machine](https://github.com/kan-linux/kan/wiki/How-to-use-LiveISO-in-Virtual-Machine)
 
 
-1. How to use LiveISO in real x86-64 laptops/PCs
+[How to use LiveISO in real x86‐64 laptops PCs](https://github.com/kan-linux/kan/wiki/How-to-use-LiveISO-in-real-x86%E2%80%9064-laptops-PCs)
 
 
-1. How to handle unrecognized hardware on your laptop or PC
+[How to handle unrecognized hardware on your laptop or PC](https://github.com/kan-linux/kan/wiki/How-to-handle-unrecognized-hardware-on-your-laptop-or-PC)
 
-
-1. How to build llama.cpp on your installed Kan-Linux
+[How to build llama.cpp on your installed Kan‐Linux](https://github.com/kan-linux/kan/wiki/How-to-build-llama.cpp-on-your-installed-Kan%E2%80%90Linux)
 

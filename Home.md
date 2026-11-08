@@ -12,6 +12,6 @@ Welcome to the kan-Linux wiki!
 
 [How to build llama.cpp on your installed Kan‐Linux](https://github.com/kan-linux/kan/wiki/How-to-build-llama.cpp-on-your-installed-Kan%E2%80%90Linux)
 
-[How to update / install components on your installed Kan‐Linux](https://github.com/kan-linux/kan/wiki/How-to-update-install-components-on-your-installed-Kan%E2%80%90Linux)
+[How to update / install components on your installed Kan‐Linux](https://github.com/kan-linux/kan/wiki/How-to-update---install-components-on-your-installed-Kan%E2%80%90Linux)
 
 [Keyboard shortcuts in desktop mode](https://github.com/kan-linux/kan/wiki/Keyboard-shortcuts-in-desktop-mode)

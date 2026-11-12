@@ -1,7 +1,7 @@
 ## How to use LiveISO in real x86-64 laptops/PCs
 - Create LiveUSB from the download LiveISO
   - verify the USB device path is `/dev/sdb` with `lsblk`(**ATTENTION here**)
-  - sudo dd if=kan-linux-0.3.0-dev-x86_64.iso of=/dev/sdb bs=4M status=progress conv=fsync
+  - sudo dd if=kan-linux-0.3.2-x86_64.iso of=/dev/sdb bs=4M status=progress conv=fsync
 
 - Configure BIOS settings on your laptop or PC before installing Kan-Linux from the LiveUSB.
 

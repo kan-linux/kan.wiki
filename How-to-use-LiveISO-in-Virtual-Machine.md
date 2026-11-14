@@ -6,7 +6,7 @@ You can try the LiveISO on your favorite Linux OS (make sure [QEMU](https://www.
 
 ```bash
 
-qemu-system-x86_64 -enable-kvm -cpu host -m 4G -smp 2  -cdrom kan-linux-0.3.0-x86_64.iso -device virtio-vga-gl,xres=1920,yres=1080 -display gtk,gl=on  -smbios type=1,manufacturer="kan-linux",product="kan-linux 0.3.0",version="0.3.0" -usb -device usb-tablet -audiodev pa,id=audio0,out.buffer-length=100000,in.buffer-length=100000,timer-period=1000 -device intel-hda -device hda-duplex,audiodev=audio0 -netdev user,id=net0,hostfwd=tcp::2222-:22 -device virtio-net-pci,netdev=net0
+qemu-system-x86_64 -enable-kvm -cpu host -m 4G -smp 2  -cdrom kan-linux-0.3.2-x86_64.iso -device virtio-vga,xres=1920,yres=1080 -display gtk  -smbios type=1,manufacturer="kan-linux",product="kan-linux 0.3.2",version="0.3.2" -usb -device usb-tablet -audiodev pa,id=audio0,out.buffer-length=100000,in.buffer-length=100000,timer-period=1000 -device intel-hda -device hda-duplex,audiodev=audio0 -netdev user,id=net0,hostfwd=tcp::2222-:22 -device virtio-net-pci,netdev=net0
 
 ```
 

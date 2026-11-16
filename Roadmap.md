@@ -7,8 +7,5 @@
 - [x] Stage 2.5: Integrate desktop-native AI Agent in Kan-Linux on physical x86_64 hardware
 - [x] Milestone: Kan-Linux achieved full self-hosting for the first time at 15:20 (UTC+0800) on Nov 09, 2026. All subsequent development, building and iteration of Kan-Linux will happen **inside Kan-Linux itself**. 
 - [ ] Stage 2.6: Refine and stabilize for physical x86_64 desktops / laptops
-- [ ] Stage 3: Refine and stabilized Kan-Linux on physical x86_64 hardware
-- [ ] Stage 4: Agent-First
-
-
-Stage 3 & Stage 4 can be parallel.
+- [ ] Stage 3: Agent-First
+- [ ] Stage 3.1: Agent-based build system for other components

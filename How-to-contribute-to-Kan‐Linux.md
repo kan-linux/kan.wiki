@@ -1,4 +1,4 @@
-Drawing inspiration from the policy models of Red Hat’s RHEL and [XZ Utils backdoor](https://en.wikipedia.org/wiki/XZ_Utils_backdoor), Kan-Linux’s core base system will not be publicly open-sourced(We will make Kan-Linux as security as possible). That said, community contributions to other open components of Kan-Linux are still welcome.
+Drawing inspiration from the policy models of Red Hat’s RHEL and [XZ Utils backdoor](https://en.wikipedia.org/wiki/XZ_Utils_backdoor), Kan-Linux’s core base system will not be publicly open-sourced(We will make Kan-Linux as security as possible) at the moment. That said, community contributions to other open components of Kan-Linux are still welcome.
 
 
 #### Contribute to Kan-Linux’s custom desktop shell

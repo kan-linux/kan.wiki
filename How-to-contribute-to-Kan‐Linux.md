@@ -1,4 +1,9 @@
-Drawing inspiration from the policy models of Red Hat’s RHEL and [XZ Utils backdoor](https://en.wikipedia.org/wiki/XZ_Utils_backdoor), Kan-Linux’s core base system will not be publicly open-sourced(We will make Kan-Linux as security as possible) at the moment. That said, community contributions to other open components or upstream components(such as Hyprland, strata) of Kan-Linux are still welcome.
+Drawing inspiration from the policy models of Red Hat’s RHEL and [XZ Utils backdoor](https://en.wikipedia.org/wiki/XZ_Utils_backdoor), Kan-Linux’s core base system will not be publicly open-sourced(We will make Kan-Linux as security as possible) at the moment. That said, community contributions to other fully open components(such as Kan-Agent, desktop-shell) or upstream components(such as Hyprland, strata) of Kan-Linux are still welcome.
+
+
+#### Contribution to Kan-Linux's Agent subsystem: Kan-Agent
+
+https://github.com/kan-linux/kan-agent
 
 
 #### Contribute to Kan-Linux’s custom desktop shell
@@ -10,9 +15,6 @@ We maintain [a customized Omarchy desktop shell](https://github.com/kan-linux/om
 - Maintainers can push to branches in the `kan` repo and merge PRs into the `master` branch
 - Read [CONTRIBUTING.md](CONTRIBUTING.md) for more information
 
-#### Contribution to Kan-Linux's wiki
-
-https://github.com/kan-linux/kan/wiki
 
 #### Your valuable feedback
 
